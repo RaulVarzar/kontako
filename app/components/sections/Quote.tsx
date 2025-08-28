@@ -10,8 +10,8 @@ const Quote = () => {
           Fulfil your dreams
         </h3>
         <h1 className="text-4xl md:text-5xl lg:text-6xl max-w-5xl font-extralight text-center text-gray-800">
-          " Kontako is committed to providing the best service in meeting your
-          property needs for your future "
+          &quot; Kontako is committed to providing the best service in meeting
+          your property needs for your future &quot;
         </h1>
         <UserCard
           name="Kianna Curtis"

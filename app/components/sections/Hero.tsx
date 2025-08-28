@@ -13,7 +13,7 @@ const HeroSectiosn = () => {
         quality={100}
         className=" absolute bottom-0 object-bottom"
       />
-      <div className="flex flex-col items-center sm:items-start w-full h-fit px-8 md:px-12 lg:px-16 xl:px-24 2xl:px-32 py-4 md:py-6 lg:py-10 xl:py-12 2xl:py-16 absolute bottom-0 left-0">
+      <div className="flex flex-col text-white items-center sm:items-start w-full h-fit px-8 md:px-12 lg:px-16 xl:px-24 2xl:px-32 py-4 md:py-6 lg:py-10 xl:py-12 2xl:py-16 absolute bottom-0 left-0">
         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl 2xl:text-9xl font-bold uppercase">
           The future
         </h1>
