@@ -1,0 +1,56 @@
+{
+  "advantages": [
+    {
+      "title": "Innovative Designs",
+      "text": "We craft modern architectural solutions that combine creativity with functionality, ensuring every project stands out.",
+      "image": "/images/advantages/1.webp"
+    },
+    {
+      "title": "Modern architecture&technology",
+      "text": "Our team prioritizes eco-friendly materials and energy-efficient concepts to create buildings that respect the environment.",
+      "image": "/images/advantages/2.webp"
+    },
+    {
+      "title": "Efficient layout design",
+      "text": "From contemporary homes to luxury apartments, we design living spaces that balance comfort, elegance, and practicality.",
+      "image": "/images/advantages/3.webp"
+    },
+    {
+      "title": "Short implementation time",
+      "text": "We develop office buildings, retail spaces, and public structures that enhance productivity and enrich communities.",
+      "image": "/images/advantages/4.webp"
+    },
+    {
+      "title": "Years of guarantee",
+      "text": "With years of experience and a client-first philosophy, our firm delivers projects on time, within budget, and beyond expectations.",
+      "image": "/images/advantages/5.webp"
+    }
+  ],
+  "accordion": [
+    {
+      "title": "Comfort & Space",
+      "image": "/images/accordion/1.webp",
+      "text": "Alkan house is an 84 m2 residential space with an optimal layout of rooms and modern design."
+    },
+    {
+      "title": "Quality & Craftsmanship",
+      "image": "/images/accordion/2.webp",
+      "text": "Explore decentralized ownership models with smart contracts and tokenized assets."
+    },
+    {
+      "title": "Energy net zero",
+      "image": "/images/accordion/3.webp",
+      "text": "Our buildings are designed to consume as little energy as possible, achieving net-zero status."
+    },
+    {
+      "title": "Affordability & Accessibility",
+      "image": "/images/accordion/4.webp",
+      "text": "A platform connecting buyers and sellers directly within the property ecosystem."
+    },
+    {
+      "title": "Sustainability & Eco-friendliness",
+      "image": "/images/accordion/2.webp",
+      "text": "We prioritize eco-friendly materials and energy-efficient concepts to create buildings that respect the environment."
+    }
+  ]
+}
